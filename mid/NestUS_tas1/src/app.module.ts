@@ -6,11 +6,13 @@ import { AppService } from "@/src/app.service";
 import global_config from "@/config/global_config";
 import { BullModule } from "@nestjs/bull";
 import { EmployeModule } from "./modules/Employes/employe_module";
+import { ProductsModule } from "./modules/Products/products.module";
 
 @Module({
   imports: [
     PostgresDatabaseProviderModule,
     EmployeModule,
+    ProductsModule,
 
     ConfigModule.forRoot({
       isGlobal: true,

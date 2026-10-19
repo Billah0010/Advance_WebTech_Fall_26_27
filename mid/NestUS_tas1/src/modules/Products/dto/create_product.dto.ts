@@ -1,29 +1,21 @@
 
-import {
-  
-  IsNotEmpty,
-  IsNumber,
-  IsInt,
-  Min,
-  
-} from 'class-validator';
+import { IsInt, IsNotEmpty, IsNumber, IsString, Min } from "class-validator";
 
 export class CreateProductsDto {
-  
+  @IsString()
   @IsNotEmpty()
-  name: string;
+  name!: string;
 
-  
+  @IsString()
   @IsNotEmpty()
-  category: string;
+  category!: string;
 
   @IsNumber({ maxDecimalPlaces: 2 })
   @Min(0)
-  price: number;
+  price!: number;
 
   @IsInt()
   @Min(0)
-  quantity: number;
+  quantity!: number;
 }
-
 

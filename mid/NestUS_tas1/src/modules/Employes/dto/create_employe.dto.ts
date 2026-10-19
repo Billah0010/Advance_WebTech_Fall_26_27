@@ -10,25 +10,25 @@ import {
 export class CreateEmployesDto {
   @IsString()
   @IsNotEmpty()
-  name: string;
+  name!: string;
 
   @IsEmail()
   @IsNotEmpty()
-  email: string;
+  email!: string;
 
   @IsString()
   @IsNotEmpty()
-  phone: string;
+  phone!: string;
 
   @IsString()
   @IsNotEmpty()
-  password: string;
+  password!: string;
 
   @IsInt()
   @Min(0)
-  age: number;
+  age!: number;
 
   @IsInt()
   @Min(0)
-  yearsOfWorking: number;
+  yearsOfWorking!: number;
 }
